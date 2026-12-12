@@ -1,10 +1,10 @@
 # [Bronze V] Hello World - 2557 
 
-[문제 링크](https://www.acmicpc.net/problem/2557) 
+[문제 링크](https://acmicpc.net/problem/2557) 
 
 ### 성능 요약
 
-메모리: 1112 KB, 시간: 0 ms
+메모리: 1004 KB, 시간: 0 ms, 언어: C11
 
 ### 분류
 
@@ -12,20 +12,20 @@
 
 ### 제출 일자
 
-2026년 2월 24일 17:32:57
+2026년 12월 12일 21:47:18
 
 ### 문제 설명
 
 <p>
-	Hello World!를 출력하시오.</p>
+Hello World!를 출력하시오.</p>
 
 ### 입력 
 
  <p>
-	없음</p>
+없음</p>
 
 ### 출력 
 
  <p>
-	Hello World!를 출력하시오.</p>
+Hello World!를 출력하시오.</p>
 
