@@ -1,11 +1,10 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
 	int a, b;
 
-	while (scanf("%d %d", &a, &b) == 2) {
-		printf("%d\n%d\n%d\n%d\n%d\n", a + b, a - b, a * b, a / b, a % b);
-	}
+	scanf("%d %d", &a, &b);
+	printf("%d\n%d\n%d\n%d\n%d", a + b, a - b, a * b, a / b, a % b);
 
 	return 0;
 }
