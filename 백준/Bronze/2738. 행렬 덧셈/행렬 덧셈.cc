@@ -1,37 +1,41 @@
-#include <iostream>
-#include <vector>
-using namespace std;
+#include <stdio.h>
+#include <stdlib.h>
 
-void add_ab(const vector<vector<int>>& alist, const vector<vector<int>>& blist, int n, int m) {
+int main() {
+	int n, m;
+	scanf("%d %d", &n, &m);
+
+	int** p1 = (int**)malloc(sizeof(int*) * n);
+	int** p2 = (int**)malloc(sizeof(int*) * n);
+
+	for (int i = 0; i < 2; i++) {
+		for (int j = 0; j < n; j++) {
+			int l;
+			if (i == 0) {
+				p1[j] = (int*)malloc(sizeof(int) * m);
+				for (int k = 0; k < m; k++) {
+					scanf("%d", &l);
+
+					p1[j][k] = l;
+				}
+			}
+			else {
+				p2[j] = (int*)malloc(sizeof(int) * m);
+				for (int k = 0; k < m; k++) {
+					scanf("%d", &l);
+
+					p2[j][k] = l;
+				}
+			}
+		}
+	}
+
 	for (int i = 0; i < n; i++) {
 		for (int j = 0; j < m; j++) {
-			cout << alist[i][j] + blist[i][j] << (j == m - 1 ? "" : " ");
+			printf("%d ", p1[i][j] + p2[i][j]);
 		}
-		cout << "\n";
+		printf("\n");
 	}
-}
-
-int main(void) {
-	ios_base::sync_with_stdio(false);
-	cin.tie(NULL);
-
-	int n = 0, m = 0;
-	if (!(cin >> n >> m)) return 0;
-
-	vector<vector<int>> alist(n, vector<int>(m, 0));
-	for (int i = 0; i < n; i++) {
-		for (int j = 0; j < m; j++) {
-			if (!(cin >> alist[i][j])) return 0;
-		}
-	}
-	vector<vector<int>> blist(n, vector<int>(m, 0));
-	for (int i = 0; i < n; i++) {
-		for (int j = 0; j < m; j++) {
-			if (!(cin >> blist[i][j])) return 0;
-		}
-	}
-
-	add_ab(alist, blist, n, m);
 
 	return 0;
 }
