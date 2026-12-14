@@ -1,10 +1,10 @@
 # [Silver V] 크로아티아 알파벳 - 2941 
 
-[문제 링크](https://www.acmicpc.net/problem/2941) 
+[문제 링크](https://acmicpc.net/problem/2941) 
 
 ### 성능 요약
 
-메모리: 2024 KB, 시간: 0 ms
+메모리: 1128 KB, 시간: 1 ms, 언어: C99
 
 ### 분류
 
@@ -12,53 +12,53 @@
 
 ### 제출 일자
 
-2026년 3월 3일 23:49:28
+2026년 12월 14일 18:30:42
 
 ### 문제 설명
 
 <p>예전에는 운영체제에서 크로아티아 알파벳을 입력할 수가 없었다. 따라서, 다음과 같이 크로아티아 알파벳을 변경해서 입력했다.</p>
 
 <table class="table table-bordered table-center-20 th-center td-center">
-	<thead>
-		<tr>
-			<th>크로아티아 알파벳</th>
-			<th>변경</th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td>č</td>
-			<td>c=</td>
-		</tr>
-		<tr>
-			<td>ć</td>
-			<td>c-</td>
-		</tr>
-		<tr>
-			<td>dž</td>
-			<td>dz=</td>
-		</tr>
-		<tr>
-			<td>đ</td>
-			<td>d-</td>
-		</tr>
-		<tr>
-			<td>lj</td>
-			<td>lj</td>
-		</tr>
-		<tr>
-			<td>nj</td>
-			<td>nj</td>
-		</tr>
-		<tr>
-			<td>š</td>
-			<td>s=</td>
-		</tr>
-		<tr>
-			<td>ž</td>
-			<td>z=</td>
-		</tr>
-	</tbody>
+<thead>
+<tr>
+<th>크로아티아 알파벳</th>
+<th>변경</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>č</td>
+<td>c=</td>
+</tr>
+<tr>
+<td>ć</td>
+<td>c-</td>
+</tr>
+<tr>
+<td>dž</td>
+<td>dz=</td>
+</tr>
+<tr>
+<td>đ</td>
+<td>d-</td>
+</tr>
+<tr>
+<td>lj</td>
+<td>lj</td>
+</tr>
+<tr>
+<td>nj</td>
+<td>nj</td>
+</tr>
+<tr>
+<td>š</td>
+<td>s=</td>
+</tr>
+<tr>
+<td>ž</td>
+<td>z=</td>
+</tr>
+</tbody>
 </table>
 
 <p>예를 들어, ljes=njak은 크로아티아 알파벳 6개(lj, e, š, nj, a, k)로 이루어져 있다. 단어가 주어졌을 때, 몇 개의 크로아티아 알파벳으로 이루어져 있는지 출력한다.</p>
