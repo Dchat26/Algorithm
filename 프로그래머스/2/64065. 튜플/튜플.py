@@ -1,17 +1,11 @@
 def solution(s):
-    s_groups = s[2:-2].split("},{")
-    
-    sslist = []
-    for group in s_groups:
-        m_list = list(map(int, group.split(',')))
-        sslist.append(m_list)
-        
-    sslist.sort(key=len)
+    slist = [list(map(int, i.strip('{}').split(','))) for i in s.split('},{')]
+    slist.sort(key=lambda x: len(x))
     
     answer = []
-    for i in sslist:
+    for i in slist:
         for j in i:
-            if j not in answer:
+            if not j in answer:
                 answer.append(j)
-                
+    
     return answer
