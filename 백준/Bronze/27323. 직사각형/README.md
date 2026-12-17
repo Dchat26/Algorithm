@@ -1,22 +1,22 @@
 # [Bronze V] 직사각형 - 27323 
 
-[문제 링크](https://www.acmicpc.net/problem/27323) 
+[문제 링크](https://acmicpc.net/problem/27323) 
 
 ### 성능 요약
 
-메모리: 2020 KB, 시간: 0 ms
+메모리: 1128 KB, 시간: 1 ms, 언어: C99
 
 ### 분류
 
-수학, 기하학, 사칙연산
+사칙연산, 기하학, 수학
 
 ### 제출 일자
 
-2026년 3월 7일 17:22:37
+2026년 12월 17일 19:10:25
 
 ### 문제 설명
 
-<p>정수 <var>A, B</var> 가 주어진다. 세로 길이가 <var>A</var> cm, 가로 길이가 <var>B</var> cm 인 아래와 같은 직사각형의 넓이를 cm<sup>2</sup> 단위로 구하시오.</p>
+<p>정수&nbsp;<var>A, B</var>&nbsp;가 주어진다. 세로 길이가&nbsp;<var>A</var>&nbsp;cm, 가로 길이가&nbsp;<var>B</var>&nbsp;cm 인 아래와 같은 직사각형의 넓이를&nbsp;cm<sup>2</sup>&nbsp;단위로 구하시오.</p>
 
 <p style="text-align: center;"><img alt="" src="https://upload.acmicpc.net/4709c305-92ed-40a0-ab2e-3ade81daed95/-/preview/"></p>
 
@@ -29,5 +29,5 @@
 
 ### 출력 
 
- <p>세로 길이가 <var>A</var> cm, 가로 길이가 <var>B</var> cm인 직사각형의 넓이를 cm<sup>2</sup> 단위로 구하고, 단위 (cm<sup>2</sup>)를 생략하여 출력한다.</p>
+ <p>세로 길이가&nbsp;<var>A</var>&nbsp;cm, 가로 길이가&nbsp;<var>B</var>&nbsp;cm인 직사각형의 넓이를&nbsp;cm<sup>2</sup>&nbsp;단위로 구하고, 단위&nbsp;(cm<sup>2</sup>)를 생략하여 출력한다.</p>
 
