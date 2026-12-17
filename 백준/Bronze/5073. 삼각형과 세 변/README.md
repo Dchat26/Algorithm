@@ -1,27 +1,27 @@
 # [Bronze III] 삼각형과 세 변 - 5073 
 
-[문제 링크](https://www.acmicpc.net/problem/5073) 
+[문제 링크](https://acmicpc.net/problem/5073) 
 
 ### 성능 요약
 
-메모리: 2020 KB, 시간: 0 ms
+메모리: 1128 KB, 시간: 1 ms, 언어: C99
 
 ### 분류
 
-수학, 구현, 기하학
+기하학, 구현, 수학
 
 ### 제출 일자
 
-2026년 3월 7일 19:48:40
+2026년 12월 17일 19:59:09
 
 ### 문제 설명
 
 <p>삼각형의 세 변의 길이가 주어질 때 변의 길이에 따라 다음과 같이 정의한다.</p>
 
 <ul>
-	<li>Equilateral :  세 변의 길이가 모두 같은 경우</li>
-	<li>Isosceles : 두 변의 길이만 같은 경우</li>
-	<li>Scalene : 세 변의 길이가 모두 다른 경우</li>
+<li>Equilateral : &nbsp;세 변의 길이가 모두 같은 경우</li>
+<li>Isosceles : 두 변의 길이만 같은 경우</li>
+<li>Scalene : 세 변의 길이가 모두 다른 경우</li>
 </ul>
 
 <p>단 주어진 세 변의 길이가 삼각형의 조건을 만족하지 못하는 경우에는 "Invalid" 를 출력한다. 예를 들어 6, 3, 2가 이 경우에 해당한다. 가장 긴 변의 길이보다 나머지 두 변의 길이의 합이 길지 않으면 삼각형의 조건을 만족하지 못한다.</p>
@@ -34,5 +34,5 @@
 
 ### 출력 
 
- <p>각 입력에 맞는 결과 (Equilateral, Isosceles, Scalene, Invalid) 를 출력하시오.</p>
+ <p>각 입력에 맞는 결과&nbsp;(Equilateral, Isosceles, Scalene, Invalid) 를 출력하시오.</p>
 
