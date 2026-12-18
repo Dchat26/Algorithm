@@ -1,18 +1,18 @@
 # [Bronze II] 알고리즘 수업 - 알고리즘의 수행 시간 6 - 24267 
 
-[문제 링크](https://www.acmicpc.net/problem/24267) 
+[문제 링크](https://acmicpc.net/problem/24267) 
 
 ### 성능 요약
 
-메모리: 2020 KB, 시간: 0 ms
+메모리: 1128 KB, 시간: 1 ms, 언어: C99
 
 ### 분류
 
-수학, 구현, 시뮬레이션
+구현, 수학, 시뮬레이션
 
 ### 제출 일자
 
-2026년 3월 8일 18:24:29
+2026년 12월 18일 13:41:43
 
 ### 문제 설명
 
@@ -23,11 +23,11 @@
 <p>MenOfPassion 알고리즘은 다음과 같다.</p>
 
 <pre>MenOfPassion(A[], n) {
-    sum <- 0;
-    for i <- 1 to n - 2
-        for j <- i + 1 to n - 1
-            for k <- j + 1 to n
-                sum <- sum + A[i] × A[j] × A[k]; # 코드1
+    sum &lt;- 0;
+    for i &lt;- 1 to n - 2
+        for j &lt;- i + 1 to n - 1
+            for k &lt;- j + 1 to n
+                sum &lt;- sum + A[i] × A[j] × A[k]; # 코드1
     return sum;
 }</pre>
 
