@@ -1,20 +1,20 @@
-#define _CRT_SECURE_NO_WARNINGS
-
 #include <stdio.h>
 
-int gcd(int a, int b) {
-	return b == 0 ? a : gcd(b, a % b);
-}
-
 int main() {
-	int a, b, c, d;
-	scanf("%d %d %d %d", &a, &b, &c, &d);
+	int a1, b1, a2, b2;
+	scanf("%d %d %d %d", &a1, &b1, &a2, &b2);
 
-	int up = a * d + b * c;
-	int down = b * d;
-	int g = gcd(up, down);
+	int up = a1 * b2 + a2 * b1;
+	int down = b1 * b2;
+	
+	int x = up, y = down, temp;
+	while (y > 0) {
+		temp = y;
+		y = x % y;
+		x = temp;
+	}
 
-	printf("%d %d\n", up / g, down / g);
+	printf("%d %d\n", up / x, down / x);
 
 	return 0;
 }
