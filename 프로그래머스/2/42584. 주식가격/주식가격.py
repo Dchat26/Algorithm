@@ -1,13 +1,15 @@
 def solution(prices):
     n = len(prices)
-    answer = []
+    answer = [0] * n
+    stack = []                          
+
     for i in range(n):
-        count = 0
-        for j in range(i + 1, n):
-            count += 1    
-            if prices[j] < prices[i]:  
-                break
-                
-        answer.append(count)
-        
+        while stack and prices[stack[-1]] > prices[i]:
+            j = stack.pop()
+            answer[j] = i - j               
+        stack.append(i)
+
+    for j in stack:                     
+        answer[j] = n - 1 - j
+
     return answer
